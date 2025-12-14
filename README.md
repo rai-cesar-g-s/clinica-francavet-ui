@@ -1,9 +1,9 @@
 
 ## 👨‍⚕️ Sistema de Agendamento em Clínica Veterinária
 
-Protótipo de interface desenvolvido no Figma para o projeto acadêmico da disciplina de IHC (Interação Humano–Computador).
+Protótipo de interface simplificado desenvolvido no Figma para o projeto acadêmico da disciplina de IHC (Interação Humano–Computador).
 
-O prototipo simula a interface de um sistema para agendamentos de consultas em uma clínica veterinária fictícia chamada "Francavet". O sistema contempla telas padrão e telas específicas para três perfis de usuário:
+O protótipo simula a interface de um sistema para agendamentos de consultas em uma clínica veterinária fictícia chamada "Francavet". O sistema contempla telas padrão e telas específicas para três perfis de usuário:
 
 - **Secretária**
 - **Veterinário**
@@ -12,10 +12,8 @@ O prototipo simula a interface de um sistema para agendamentos de consultas em u
 **Este repositório contém**:
 - Link para o protótipo no Figma.
 - Prints das telas do sistema.
-- Contexto resumido do projeto.
-- Requisitos, regras de negócio e casos de uso.
+- Contexto resumido do projeto - Requisitos, regras de negócio e casos de uso.
 - Estrutura organizada para facilitar a navegação.
-
 
 #### 📎 Link para visualizar o protótipo (recomendado)
 ➡️ Figma (visualização completa): https://www.figma.com/design/Wb5RJALue1xTMf4N2IYgHY/francavet-ui?node-id=169-108&t=yZvse6qVfS03lYes-1
@@ -39,22 +37,22 @@ Elementos visuais utilizados no protótipo:
 Telas da interface organizadas por seção.
 Sugestão de fluxo de visualização:
 
-1. `system`
-2. `seretary`
-3. `vaterianarian`
-4. `manager`
+1. `system`.
+2. `secretary`.
+3. `veterinarian`.
+4. `manager`.
 
 `pages/prototipo/`
 Fluxos gerais do sistema:
 
-- Fluxo completo
-- Fluxos individuais por etapa
+- Fluxo completo.
+- Fluxos individuais por etapa.
 ---
 ### ⚒️ Tecnologias Utilizadas
 
-- **Figma (plano gratuito)**: construção do protótipo
-- **Unsplash**: imagens
-- **Flaticon / Freepik**: ícones
+- **Figma (plano gratuito)**: construção do protótipo.
+- **Unsplash**: imagens.
+- **Flaticon / Freepik**: ícones.
 ---
 ### 🔍 Detalhes do Protótipo
 
